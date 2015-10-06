@@ -1,0 +1,110 @@
+Q:What is java.util?
+
+Answer: Package java.util contains the collection of frame works, legacy collection classes,event mode,date,time facilities, internationalization and miscellaneous utility classes
+
+Some classes of java.util:
+
+Arrays
+bitset
+Date
+collections
+Scanner
+EventObject
+Formatter
+LinkedList
+HashSet
+Objects
+Random
+Timer
+TimerTask
+----Scanner class:
+
+Following is the declaration for java.util.Scanner class:
+
+           public final class Scanner
+           extends object
+           implements iterator<String>
+Methods of Scanner class:
+
+nextInt()
+ 
+next()
+
+nextLine()
+
+nextDouble()
+
+nextBoolean()
+
+nextByte()
+
+remove()
+
+reset()
+
+nextFloat()
+
+nextLong()
+
+wait()
+
+toString()
+
+nextBigInteger()
+
+Use of Scanner class:
+
+package learningjava;
+
+import java.util.Scanner; public class LearningJava {
+
+public static void main(String[] args) {
+    Scanner in = new Scanner(System.in);
+    int a,b;
+    System.out.println("Enter value for  a");
+    a=in.nextInt();
+    System.out.println("Enter value for  b");
+    b=in.nextInt();
+    System.out.println("Value of a and b is here");
+    System.out.println("a="+a);
+    System.out.println("b="+b);
+}
+}
+
+Other Packages in Java:
+
+-2 java.applet:
+
+java.applet provides the classes that are necessary to create an applet and the classes an applet uses to communicate with its applet context.
+
+-3 java.net:
+
+It provides classes that are implementing for networking applications.
+
+-4 java.awt:
+
+It contains all of the classes for creating user interfaces and for painting graphics and images.
+
+-5 java.sql:
+
+It provides the API for accessing and processing data stored in a data source (Relational database) using the Java programming language.
+
+-6 java.security:
+
+It provides the classes and interfaces for the security frameworks.
+
+-7 java.text:
+
+It provides classes and interfaces for handling text, date, time and messaging.
+
+-8 java.io:
+
+It provides for system input and output through data streams, serialization and file systems.
+
+-9 java.math:
+
+It provides classes for mathematical operations i.e BigDecimal and BigInteger.
+
+-10: java.lang:
+
+It provides classes that are fundamentals to the design of the java programming languag.
